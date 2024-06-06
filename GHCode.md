@@ -72,8 +72,9 @@ Ex : Ignorer de la ligne 78 à la colonne 12 jusqu'à la ligne 101 à la colonne
 
 ## Exemples d'usage
 
-Afficher les lignes 10 à 29 du fichier `code/RecetteRecyclerViewString/app/src/main/java/org/depinfo/recetterecyclerview/adapter/MonAdapter.kt` qui est dans le repo `3N5-Prog3`, de l'utilisateur `departement-info-cem`, tout en ignorant les lignes 10 à 17, 
+Afficher les lignes 10 à 29 du fichier `code/RecetteRecyclerViewString/app/src/main/java/org/depinfo/recetterecyclerview/adapter/MonAdapter.kt` qui est dans le repo `3N5-Prog3`, de l'utilisateur `departement-info-cem`, tout en ignorant les lignes 10 à partir de la colonne 17 jusqu'à la ligne 10 colonne 90, et les lignes 19 à 28. 
 
+```mdx
 <GHCode
   repo="3N5-Prog3"
   filePath="code/RecetteRecyclerViewString/app/src/main/java/org/depinfo/recetterecyclerview/adapter/MonAdapter.kt"
@@ -81,3 +82,7 @@ Afficher les lignes 10 à 29 du fichier `code/RecetteRecyclerViewString/app/src/
   startLine="10"
   endLine="29"
 />
+```
+
+<img width="1082" alt="Capture d’écran, le 2024-06-06 à 17 38 26" src="https://github.com/departement-info-cem/depinfo-gabarit/assets/19349898/524b0325-8c80-4eb9-81fe-3378279071f1">
+
