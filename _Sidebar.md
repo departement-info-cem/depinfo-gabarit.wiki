@@ -3,3 +3,4 @@
   - [Highlight](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Highlight)
   - [Row et Column](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Row)
   - [Video](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Video)
+  - [DocsViewer](https://github.com/departement-info-cem/depinfo-gabarit/wiki/DocsViewer)
