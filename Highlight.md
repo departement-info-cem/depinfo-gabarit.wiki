@@ -1,5 +1,3 @@
-# Highlight
-
 Surligner un bout de texte d'une couleur.
 
 ## Paramètres
