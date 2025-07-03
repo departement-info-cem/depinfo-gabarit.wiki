@@ -1,4 +1,4 @@
-Calendrier des cours pour un enseignant en particulier.
+Créé pour générer un calendrier des cours. La composante mais se fit sur des attributs définis dans [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js).
 
 ## Fonctionnement
 
