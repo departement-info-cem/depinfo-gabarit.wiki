@@ -1,5 +1,3 @@
-# Row et Column
-
 Une `Column` permet de séparer une partie d'une page en plusieurs parties.
 
 Les `Column` doivent toujours être définies dans des `Row`.
