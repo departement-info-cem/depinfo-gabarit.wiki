@@ -1,5 +1,3 @@
-# Video
-
 Afficher des vidéos hébergées sur des sites web tel que Youtube, Dailymotion, Vimeo
 
 ## Paramètres
