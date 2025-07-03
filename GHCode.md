@@ -1,5 +1,3 @@
-# GHCode
-
 Afficher le contenu d'un fichier de code source qui est hébergé sur Github.
 
 ## Paramètres
