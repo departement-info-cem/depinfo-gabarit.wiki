@@ -2,7 +2,7 @@ Une `Column` permet de séparer une partie d'une page en plusieurs parties.
 
 Les `Column` doivent toujours être définies dans des `Row`.
 
-En arrière, c'est la grille de [Bootstrap](https://getbootstrap.com/docs/4.0/layout/grid/) qui est utilisée.
+En arrière, c'est la grille de [Bootstrap](https://getbootstrap.com/docs/5.3/layout/css-grid/) qui est utilisée.
 
 ## Paramètres d'un `Row`
 
@@ -16,6 +16,10 @@ Taille de la colonne sur 12.
 
 - La taille doit absolument être entre 1 et 12.
 - Par défaut, toutes les colonnes se séparent la taille de la colonne entre elles 
+
+### `vCenter` (optionnel)
+
+- Centrer verticalement le contenu de la colonne.
 
 ## Exemples d'usage
 
@@ -33,11 +37,11 @@ Elle prend le 3/12ième de l'espace.
 :::
 
 </Column>
-<Column size="4">
+<Column size="4" vCenter>
 
 :::tip Contenu de la 2ième colonne.
 
-Elle prend le 4/12ième de l'espace.
+Elle prend le 4/12ième de l'espace. Sera aussi centré verticalement.
 
 :::
 
