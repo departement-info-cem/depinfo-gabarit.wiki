@@ -6,3 +6,5 @@
   - [DocsViewer](https://github.com/departement-info-cem/depinfo-gabarit/wiki/DocsViewer)
   - [MainDocsGrid](https://github.com/departement-info-cem/depinfo-gabarit/wiki/MainDocsGrid)
   - [MainDocsCalendar](https://github.com/departement-info-cem/depinfo-gabarit/wiki/MainDocsCalendar)
+  - [WeeklySchedule](https://github.com/departement-info-cem/depinfo-gabarit/wiki/WeeklySchedule)
+  - [ConsoleWindow](https://github.com/departement-info-cem/depinfo-gabarit/wiki/ConsoleWindow)
