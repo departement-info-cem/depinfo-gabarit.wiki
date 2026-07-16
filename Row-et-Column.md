@@ -15,11 +15,12 @@ Aucuns
 Taille de la colonne sur 12.
 
 - La taille doit absolument être entre 1 et 12.
-- Par défaut, toutes les colonnes se séparent la taille de la colonne entre elles 
+- La valeur doit être numérique (ex: `size={3}`).
+- Par défaut, toutes les colonnes se partagent l'espace disponible.
 
 ### `vCenter` (optionnel)
 
-- Centrer verticalement le contenu de la colonne.
+- Centre verticalement le contenu de la colonne (`vCenter` ou `vCenter={true}`).
 
 ## Exemples d'usage
 
@@ -28,7 +29,7 @@ Taille de la colonne sur 12.
 ```mdx
 <Row>
 
-<Column size="3" >
+<Column size={3}>
 
 :::danger Contenu de la première colonne.
 
@@ -37,7 +38,7 @@ Elle prend le 3/12ième de l'espace.
 :::
 
 </Column>
-<Column size="4" vCenter>
+<Column size={4} vCenter>
 
 :::tip Contenu de la 2ième colonne.
 

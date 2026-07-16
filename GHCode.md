@@ -34,6 +34,10 @@ Si ce paramètre n'est pas spécifié, on affiche le contenu du fichier jusqu'à
 
 Afficher le numéro de chaque ligne dans le rendu du fichier.
 
+### readonly (Optionnel) (Valeur par défaut = `false`)
+
+Affiche le bloc dans un mode lecture seule (classe CSS dédiée).
+
 ### branch (Optionnel) (Valeur par défaut = `main`)
 
 Branche git sur laquelle le code se trouve.
@@ -77,8 +81,10 @@ Afficher les lignes 10 à 29 du fichier `code/RecetteRecyclerViewString/app/src/
   repo="3N5-Prog3"
   filePath="code/RecetteRecyclerViewString/app/src/main/java/org/depinfo/recetterecyclerview/adapter/MonAdapter.kt"
   ignore="10:17-10:90,19-28"
-  startLine="10"
-  endLine="29"
+  startLine={10}
+  endLine={29}
+  showLineNumber={true}
+  readonly={true}
 />
 ```
 

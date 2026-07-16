@@ -1,16 +1,30 @@
-Créé pour générer un calendrier des cours. La composante mais se fit sur des attributs définis dans [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js).
+Créé pour générer un calendrier mensuel des cours. La composante se base sur des attributs définis dans [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js).
 
 ## Fonctionnement
 
-Les dates du calendrier sont définis dans la propriété `customProps >` [`calendrier`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L11) de chaque cours dans la sidebar.
+Les dates du calendrier sont définies dans la propriété `customProps > calendrier` de chaque cours dans la sidebar.
 
-ll faut fournir une liste de clés - valeurs où la clé est la nom de l'enseignant, et la valeur la date où le cours aura lieu. Les dates doivent être au format `YYYY-MM-DD`.
+Le format attendu est:
+
+```js
+calendrier: {
+	"Prof 1": [
+		{ "1010": "2025-06-09" }
+	],
+	"Prof 2": [
+		{ "1020": "2025-06-09" },
+		{ "1030": "2025-06-09" }
+	]
+}
+```
+
+Chaque professeur pointe vers une liste d'objets `{ "groupe": "YYYY-MM-DD" }`.
 
 ## Attributs
 
 ### professorName
 
-Spécifier le calendrier pour le professeur spécifié. Le nom spécifié doit être un match exact avec la clé qui est définit dans le cours dans [sidebars.js](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L12)
+Spécifier le calendrier du professeur ciblé. Le nom doit correspondre exactement à une clé définie dans `customProps.calendrier`.
 
 ## Exemple d'utilisation
 

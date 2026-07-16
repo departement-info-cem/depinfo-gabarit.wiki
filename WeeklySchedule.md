@@ -2,16 +2,53 @@ Ce composant permet à un professeur d'insérer son horaire hebdomadaire sur un 
 
 ## Fonctionnement
 
-Ce composant construit un horaire à partir d'un fichier json. Il est recommandé de le sauvegarder dans la section statique du site (`web/static/horaire_nomduprof.json`). Chaque horaire différent (chaque professeur) doit avoir son propre fichier json.
+Ce composant construit un horaire à partir d'un fichier JSON (`dataUrl`) ou directement à partir d'un objet (`data`).
 
-Un bouton Imprimer est disponible pour produire une version imprimable de l'horaire (fonctionnalité bêta pour le moment)
+Il est recommandé de sauvegarder les fichiers JSON d'horaire dans `web/static/`.
+
+Un bouton Imprimer est disponible pour produire une version imprimable de l'horaire.
+
+## Paramètres
+
+### `title` (Optionnel)
+
+Titre affiché au-dessus de l'horaire.
+
+### `dataUrl` (Optionnel)
+
+Chemin ou URL vers le JSON de l'horaire. Exemple: `"/horaire_profx.json"`.
+
+### `data` (Optionnel)
+
+Objet JavaScript contenant l'horaire. Si `data` est fourni, il est prioritaire sur `dataUrl`.
 
 ## Exemple d'utilisation
 
-Pour insérer l'horaire, il suffit d'insérer ceci dans le fichier md/mdx. Par exemple, pour le fichier json `web/static/horaire_paulmeilleur.json`:
+Pour insérer l'horaire avec un fichier statique:
 
 ```html
-<WeeklySchedule title="Horaire de Paul Meilleur" dataUrl="/horaire_paulmeilleur.json" />
+<WeeklySchedule title="Horaire de Professeur X" dataUrl="/horaire_profx.json" />
+```
+
+Vous pouvez aussi passer les données directement:
+
+```jsx
+<WeeklySchedule
+  title="Horaire local"
+  data={{
+    startHour: "08:00",
+    endHour: "12:00",
+    days: ["lundi", "mardi"],
+    events: [
+      {
+        day: "lundi",
+        start: "08:30",
+        end: "10:00",
+        title: "Cours 1"
+      }
+    ]
+  }}
+/>
 ```
 
 ## Exemple de fichier JSON

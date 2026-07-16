@@ -1,15 +1,15 @@
-Créé pour générer une grille de cours. La composante ne permet aucuns paramètres, mais se fit sur plusieurs attributs définis dans [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js) et dans [l'en-tête des documents](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/docs/01-cours/01-rencontre1.1.md?plain=1#L1).
+Créé pour générer une grille de cours. La composante ne prend aucun paramètre, mais se base sur des attributs définis dans [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js) et dans l'en-tête des documents.
 
 ## Fonctionnement 
 
-La composante MainDocsGrid se base sur [`sidebar.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js) pour générer son contenu. Il y aura donc autant de case qu'il y aura d'éléments définis dans l'attribut [`docs`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L5).
+La composante MainDocsGrid se base sur [`sidebars.js`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js) pour générer son contenu. Il y aura donc autant de cases qu'il y aura d'éléments dans `docs`.
 
 ### Titre
 
-Le titre d'un bloc peut être définit de 2 façons :
+Le titre d'un bloc peut être défini de 2 façons :
 
 - Avec l'attribut [`title`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/docs/01-cours/01-rencontre1.1.md?plain=1#L2) dans le haut du document.
-- Si l'attribut n'est pas définit dans le haut du document, l'attribut [`label`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L8) de l'élément du sidebar est utilis.
+- Si l'attribut n'est pas défini dans le haut du document, l'attribut `label` de l'élément sidebar est utilisé.
 
 ### Description (Optionnel)
 
@@ -17,25 +17,55 @@ Attribut [`description`](https://github.com/departement-info-cem/depinfo-gabarit
 
 ### Avancement (Optionnel)
 
-C'est possible de définir un sous-titre dans le bas de chaque cases. L'idée initiale était de spécifier où un étudiant devrait être rendu dans son travail pratique.
+C'est possible de définir un sous-titre dans le bas de chaque case via `customProps.avancementLabel`.
 
-Un exemple est disponible [ici](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L33).
+Exemple:
+
+```js
+customProps: {
+	avancementLabel: "TP2"
+}
+```
 
 ### Pourcentage d'avancement (Optionnel)
 
-Permet d'afficher une barre de progression en lien avec l'avancement. L'idée initiale était de spécifier où un étudiant devrait être rendu dans son travail pratique. La valeur définie doit être entre 0 (0%) et 1 (100%).
+Permet d'afficher une barre de progression en lien avec l'avancement via `customProps.avancement`. La valeur doit être entre 0 (0%) et 1 (100%).
 
-Un exemple est disponible [ici](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L34).
+Exemple:
+
+```js
+customProps: {
+	avancement: 0.4
+}
+```
 
 ### Calendrier
 
-Au survol sur un élément de la liste, les dates où le cours a lieu pour les différents enseignants s'affichent. C'est possible de définir ces dates dans la propriété `customProps >` [`calendrier`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L11) du cours dans la sidebar.
+Au survol d'un élément, les dates des cours s'affichent selon `customProps.calendrier`.
 
-ll faut fournir une liste de clés - valeurs où la clé est la nom de l'enseignant, et la valeur la date où le cours aura lieu. Les dates doivent être au format `YYYY-MM-DD`.
+Le format attendu est:
+
+```js
+customProps: {
+	calendrier: {
+		"Prof 1": [{ "1010": "2025-06-09" }],
+		"Prof 2": [{ "1020": "2025-06-09" }, { "1030": "2025-06-09" }]
+	}
+}
+```
+
+Chaque professeur contient une liste de paires groupe/date.
+
+### Tooltip (Optionnel)
+
+`customProps.tooltip` permet de contrôler l'affichage de l'infobulle:
+
+- `"visible"` (défaut)
+- `"cache"` (masqué)
 
 ### Couleur d'arrière plan
 
-C'est possible de définir des couleurs d'arrière plan pour certain champs en fournissant le champ [`className`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/sidebars.js#L110) dans la sidebar. L'idée initiale était de spécifier les dates importantes dans la session, comme les remises de travaux pratiques et les examens.
+C'est possible de définir des couleurs d'arrière-plan en fournissant le champ `className` dans la sidebar. Les styles fournis ciblent notamment les valeurs contenant `tp` et `examen`.
 
 Les classes css peuvent être créées dans [`custom.css`](https://github.com/departement-info-cem/depinfo-gabarit/blob/main/web/src/css/custom.css).
 
