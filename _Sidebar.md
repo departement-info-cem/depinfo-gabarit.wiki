@@ -11,4 +11,4 @@
   - [NonVoyant](https://github.com/departement-info-cem/depinfo-gabarit/wiki/NonVoyant)
 - [GitHub Actions](https://github.com/departement-info-cem/depinfo-gabarit/wiki/GitHubActions)
   - [Déploiement](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Déploiement)
-  - [Archives de projets](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Archives de projets)
+  - [Archives de projets](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Archives_de_projets)
