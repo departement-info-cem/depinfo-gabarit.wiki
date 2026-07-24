@@ -1,5 +1,3 @@
-# Génération d'archives de projets de code
-
 Ce dépôt utilise une action GitHub qui crée et publie automatiquement des archives zip pour chaque sous-dossier présent dans le dossier code.
 
 ## Déclenchement
