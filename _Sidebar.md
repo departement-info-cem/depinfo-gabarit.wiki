@@ -9,6 +9,7 @@
   - [WeeklySchedule](https://github.com/departement-info-cem/depinfo-gabarit/wiki/WeeklySchedule)
   - [ConsoleWindow](https://github.com/departement-info-cem/depinfo-gabarit/wiki/ConsoleWindow)
   - [NonVoyant](https://github.com/departement-info-cem/depinfo-gabarit/wiki/NonVoyant)
+  - [Quiz](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Quiz)
 - [GitHub Actions](https://github.com/departement-info-cem/depinfo-gabarit/wiki/GitHubActions)
   - [Déploiement](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Déploiement)
   - [Archives de projets](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Archives)
