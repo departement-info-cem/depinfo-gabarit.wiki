@@ -5,15 +5,16 @@ Ce dépôt utilise une action GitHub qui crée et publie automatiquement des arc
 Le workflow se lance quand :
 
 - Un push est fait sur la branche main.
-- Le push contient des changements dans le dossier `code` qui est à la racine du projet.
+- Le push contient des changements dans le dossier `code` ou `papier`, ou dans le fichier `.github/workflows/generer-zips-code.yml`.
 
 ## Fonctionnement
 
 1. Le workflow parcourt chaque sous-dossier direct de code.
 2. Il génère un zip par sous-dossier.
 3. Le nom de chaque archive suit ce format : code-nom-du-dossier.zip.
-4. Il crée ensuite une Release GitHub avec un tag de type labs-numero-du-run.
-5. Toutes les archives zip sont attachées à cette Release.
+4. Il compile aussi en PDF les fichiers Typst du dossier `papier` (voir [Documents PDF](Documents-PDF)).
+5. Il crée ensuite une Release GitHub avec un tag de type labs-numero-du-run.
+6. Toutes les archives zip et tous les PDF sont attachés à cette Release.
 
 ## Exemple
 

@@ -13,3 +13,4 @@
 - [GitHub Actions](https://github.com/departement-info-cem/depinfo-gabarit/wiki/GitHubActions)
   - [Déploiement](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Déploiement)
   - [Archives de projets](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Archives)
+  - [Documents PDF](https://github.com/departement-info-cem/depinfo-gabarit/wiki/Documents-PDF)
